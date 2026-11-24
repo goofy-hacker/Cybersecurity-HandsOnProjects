@@ -1,0 +1,22 @@
+control_id,control_name,domain,indicative_csf_2_outcome,control_type,owner
+CTRL-01,Phishing-resistant privileged MFA,IAM,PR.AA-05,Preventive,IAM Lead
+CTRL-02,Conditional access and endpoint posture,IAM,PR.AA-05,Preventive,IT Director
+CTRL-03,Immutable backups and restore tests,Resilience,PR.DS-11,Responsive,Platform Lead
+CTRL-04,Multi-region recovery runbooks,Resilience,RC.RP-01,Responsive,SRE Lead
+CTRL-05,Telemetry ingest schema and provenance validation,Data Integrity,PR.DS-01,Preventive,Data Engineering
+CTRL-06,Anomaly detection for DER payloads,Detection,DE.CM-09,Detective,Data Engineering
+CTRL-07,CI secret scanning and token rotation,DevSecOps,PR.PS-06,Preventive,DevSecOps
+CTRL-08,Scoped deployment service identities,Identity,PR.AA-05,Preventive,Cloud Security
+CTRL-09,Supplier due diligence and assurance reviews,Third Party,GV.SC-06,Governance,Vendor Risk Lead
+CTRL-10,Third-party contractual SLAs and incident notice,Third Party,GV.SC-07,Governance,Legal and Vendor Risk
+CTRL-11,Quarterly access certifications,IAM,PR.AA-05,Preventive,IT Director
+CTRL-12,Cloud storage policy-as-code guardrails,Cloud Configuration,PR.PS-01,Preventive,Cloud Security
+CTRL-13,Data classification and lifecycle controls,Data Protection,PR.DS-02,Preventive,Privacy Lead
+CTRL-14,API rate limiting and bot defense,Availability,PR.IR-04,Preventive,SRE Lead
+CTRL-15,SLOs and automatic rollback,Resilience,RC.RP-05,Responsive,Engineering Director
+CTRL-16,Centralized logging and retention policy,Detection,DE.CM-01,Detective,Security Operations
+CTRL-17,Alert coverage and triage playbooks,Detection,DE.AE-03,Detective,Security Operations
+CTRL-18,Retention and deletion job verification,Privacy,PR.DS-02,Preventive,Privacy Lead
+CTRL-19,EDR fleet coverage and isolation,Endpoint,PR.PS-05,Preventive,Endpoint Lead
+CTRL-20,ML data lineage and drift controls,AI Governance,ID.RA-05,Preventive,ML Engineering Lead
+CTRL-21,Change approvals and peer reviews,Change Governance,PR.PS-01,Preventive,Engineering Director
