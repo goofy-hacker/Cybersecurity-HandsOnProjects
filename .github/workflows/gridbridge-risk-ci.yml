@@ -5,6 +5,11 @@ on:
 jobs:
   tests:
     runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: GridBridge-Cyber-Risk-Lab
+        
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
