@@ -1,0 +1,5 @@
+policy_id,classification,minimum_ratio_exclusive,maximum_ratio_inclusive,approval_authority,required_action,review_frequency_days,max_exception_days
+GP-001,Within Appetite,-1,1.0,Risk Owner,Routine monitoring,90,0
+GP-002,Above Appetite,1.0,1.25,Business Service Owner,Document deviation and treatment plan,30,90
+GP-003,Outside Tolerance,1.25,2.0,CISO,Mandatory remediation or approved exception,14,60
+GP-004,Critical Exposure,2.0,,Executive Risk Committee,Immediate escalation and management decision,7,30
