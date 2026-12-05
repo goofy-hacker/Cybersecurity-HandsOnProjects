@@ -1,0 +1,7 @@
+exception_id,risk_id,request_date,decision,status,business_justification,compensating_controls,risk_owner,approval_authority,approval_date,expiration_date,next_review_date
+EX-001,R-001,2026-11-20,Defer,Approved,"Phishing-resistant MFA rollout requires phased migration","Enhanced session monitoring and conditional access",IAM Lead,Executive Risk Committee,2026-11-22,2026-12-20,2026-12-05
+EX-002,R-003,2026-11-25,Mitigate,Pending,"Payload signature validation requires integration partner coordination","Manual telemetry reconciliation and anomaly monitoring",Data Engineering,Executive Risk Committee,,,
+EX-003,R-005,2026-11-15,Transfer,Pending,"Supplier contract renewal includes revised liability provisions","Restricted vendor access and enhanced activity logging",Vendor Risk Lead,Executive Risk Committee,,,
+EX-004,R-007,2026-11-01,Defer,Approved,"Legacy storage migration requires scheduled maintenance","Daily ACL reviews and restricted network access",Cloud Security,Executive Risk Committee,2026-11-03,2026-11-30,2026-11-24
+EX-005,R-012,2026-11-26,Accept,Approved,"Estimated residual exposure remains within assigned risk appetite","Existing EDR monitoring and endpoint security reviews",Endpoint Lead,Risk Owner,2026-11-27,,2027-02-25
+EX-006,R-013,2026-11-28,Defer,Rejected,"Training data provenance validation requires additional resources","Manual dataset review and anomaly checks",ML Engineering Lead,Executive Risk Committee,2026-11-30,,

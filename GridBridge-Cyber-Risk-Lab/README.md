@@ -1,141 +1,277 @@
-# GridBridge · Cyber Risk Intelligence Lab
+# GridBridge 2.0 | Cyber Risk Intelligence Lab
 
-**A locally runnable, interactive GRC engineering case study**  
-Python · Streamlit · Pandas · Plotly · NumPy · Pytest · GitHub Actions
+![Domain](https://img.shields.io/badge/Domain-Cybersecurity%20GRC-087F79)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-red)
+![Tests](https://img.shields.io/badge/Tests-82%20Passed-brightgreen)
+![Data](https://img.shields.io/badge/Data-Synthetic-orange)
 
-> **Fictional case study:** GridBridge Energy Analytics is not a real organization. Every asset, assessment, control statement, severity estimate, review date, and evidence request is synthesized for education. This repository is not a completed professional audit, actual control assessment, official NIST implementation, or validated financial loss model.
+## Executive Overview
 
-## Why this exists
+GridBridge is an enterprise cybersecurity governance,
+risk management and control assurance simulation designed
+for a fictional energy analytics organization.
 
-GRC is more than checkboxes. This project turns a cybersecurity risk register into an inspectable decision-support system: 15 fully specified risk scenarios, 21 mapped controls, 21 evidence records, financial scenario analysis, explicit uncertainty assumptions, and automated reporting. The goal is to demonstrate how *risk analysts, engineering, and leadership* can use a common body of traceable evidence and assumptions.
+The platform demonstrates how cybersecurity risks can
+be translated into financial exposure, governance decisions,
+control assurance conclusions and actionable audit findings.
 
-The model follows the **risk-management concepts** in NIST IR 8286 Rev. 1, IR 8286A Rev. 1 (both finalized December 2025), NIST SP 800-30 Rev. 1, and NIST CSF 2.0. **The project-specific equations, scores, thresholds, and confidence values are not NIST-prescribed formulas.**
+Rather than treating cybersecurity as a purely technical
+problem, GridBridge connects security weaknesses with
+business consequences, management accountability and
+risk-informed investment decisions.
 
-## Local quickstart · Windows PowerShell
+## Key Assessment Results
 
-Requires **Python 3.11 or 3.12** and a browser. No cloud subscription, API token, database, or internet connection is required after Python dependencies are installed.
+| Assessment Metric | Result |
+|---|---:|
+| Enterprise risk scenarios | 15 |
+| Modeled inherent annual loss | $4.44M |
+| Modeled residual annual loss | $2.96M |
+| Modeled treatment opportunity | $1.40M |
+| Risks exceeding appetite | 14 of 15 |
+| Risks requiring management escalation | 12 |
+| Security controls assessed | 21 |
+| Synthetic operating evidence population | 2,770 |
+| Operating samples evaluated | 468 |
+| Design and operating attributes assessed | 1,530 |
+| Fully effective controls | 2 |
+| Audit findings generated | 19 |
+| Critical audit findings | 12 |
+| Automated tests passed | 82 |
 
-```powershell
-cd gridbridge-cyber-risk-lab
-py -3 -m venv .venv
-.venv\Scripts\Activate.ps1
+All results represent a synthetic assessment engagement.
+
+## Project Documentation
+
+- [Project Explanation](docs/GridBridge_Project_Explanation.pdf)
+- [Results & Business Impact](docs/GridBridge_Results_and_Business_Impact.pdf)
+
+The documentation includes assessment methodologies,
+business implications, application architecture,
+actual dashboard screenshots and validated results.
+
+## Core GRC Capabilities
+
+### 1. Enterprise Cyber Risk Management
+
+- Structured enterprise risk register
+- Threat, vulnerability and business impact analysis
+- Risk ownership and treatment recommendations
+- Inherent and residual risk quantification
+- Business service exposure analysis
+
+### 2. Quantitative Cyber Risk Analysis
+
+- Annualized expected loss modeling
+- Evidence-adjusted control effectiveness assumptions
+- Monte Carlo loss simulation
+- 95th and 99th percentile loss analysis
+- Hypothetical security investment comparisons
+
+### 3. Risk Governance and Management Oversight
+
+- Risk appetite and tolerance assessment
+- Management escalation requirements
+- Risk decision authority assignment
+- Risk acceptance and exception validation
+- Expired approval and overdue review identification
+
+### 4. Control Design and Operating Effectiveness
+
+- Formal control testing plans
+- Six-attribute design effectiveness assessment
+- Reproducible operating evidence sampling
+- Control-specific testing procedures
+- Exception threshold analysis
+- Evidence sufficiency considerations
+- Overall control assurance conclusions
+
+### 5. Audit Findings and Remediation
+
+- Risk-informed finding prioritization
+- Confirmed deficiencies and assurance gaps
+- Business risk and financial exposure traceability
+- Management accountability and remediation owners
+- Target remediation deadlines
+- Independent retesting requirements
+
+### 6. Control and Evidence Traceability
+
+- Security control inventory
+- Indicative NIST CSF 2.0 mappings
+- Individual audit workpaper inspection
+- Evidence-to-control references
+- Structured assessment report exports
+
+## Interactive Workspaces
+
+| Workspace | Business Purpose |
+|---|---|
+| Executive Command Center | Enterprise risk visibility |
+| Risk Register | Risk assessment and treatment |
+| Risk Governance Center | Appetite, tolerance and escalation |
+| Risk Investigation | Individual risk analysis |
+| Monte Carlo Stress Lab | Quantitative loss simulation |
+| Control Assurance | Control testing and audit findings |
+| Methods & Exports | Reproducible assessment reporting |
+
+## Control Assurance Results
+
+### Design Effectiveness
+
+| Classification | Controls |
+|---|---:|
+| Effective Design | 7 |
+| Design Deficiency | 7 |
+| Insufficient Evidence | 7 |
+
+### Operating Effectiveness
+
+| Classification | Controls |
+|---|---:|
+| Effective | 2 |
+| Ineffective | 16 |
+| Inconclusive | 3 |
+
+### Sample Testing
+
+| Outcome | Samples |
+|---|---:|
+| Passed | 352 |
+| Failed | 69 |
+| Insufficient Evidence | 47 |
+| Total | 468 |
+
+Observed sample failure rate: 14.74%.
+
+### Audit Findings
+
+| Severity | Findings |
+|---|---:|
+| Critical | 12 |
+| High | 4 |
+| Medium | 3 |
+| Low | 0 |
+
+The assessment identifies 16 confirmed deficiencies
+and 3 assurance gaps across 13 accountable owners.
+
+## Methodology and Framework Alignment
+
+The project demonstrates concepts relevant to:
+
+- NIST Cybersecurity Framework 2.0
+- NIST SP 800-30 risk assessment practices
+- Enterprise Risk Management
+- Risk appetite and tolerance governance
+- IT audit and security control testing
+- Risk-based remediation prioritization
+- Quantitative cybersecurity risk analysis
+
+Framework mappings are indicative.
+Project-specific thresholds, severity classifications,
+financial models and testing rules are fictional
+organizational assumptions rather than prescribed
+framework requirements.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Assessment and governance engines |
+| Pandas | Structured data processing |
+| NumPy | Quantitative risk calculations |
+| Streamlit | Interactive application |
+| Plotly | Risk and assurance visualization |
+| CSV | Risk, control and evidence datasets |
+| Pytest | Automated validation |
+
+## Run Locally
+
+From the repository root:
+
+```bash
+cd GridBridge-Cyber-Risk-Lab
 python -m pip install -r requirements.txt
+```
+
+Generate synthetic operating evidence:
+
+```bash
+python scripts/generate_operating_evidence.py
+```
+
+Generate assessment reports:
+
+```bash
+python -m gridbridge.governance
+python -m gridbridge.exceptions
+python -m gridbridge.control_assessment
+python -m gridbridge.audit_findings
+```
+
+Run the application:
+
+```bash
 python -m streamlit run app.py
 ```
 
-Then open **http://localhost:8501** if the browser does not open automatically. Press `Ctrl+C` to stop. If PowerShell script execution is restricted, use the command prompt launcher `scripts\run_windows.bat` instead; it creates the environment and installs dependencies.
+Open:
 
-**macOS / Linux**
+http://localhost:8501
 
-```bash
-cd gridbridge-cyber-risk-lab
-bash scripts/run_unix.sh
-```
+## Automated Testing
 
-> The Streamlit service runs on your own machine. A standard local Streamlit development server is **not** intended for public production hosting or multi-user access. Do not upload real company or customer data to a portfolio demo.
-
-## Pages in the interactive dashboard
-
-| Workspace | What you can investigate |
-|---|---|
-| Executive Command Center | Expected annual loss, limits, business service exposure, ranked scenarios, heat map |
-| Risk Register | Filter and edit assumed event rates, severities, controls, confidence and appetite; export CSV |
-| Risk Investigation | Trace a threat to a weakness, consequence, accountable owner, controls and sample evidence; run what-if sliders |
-| Monte Carlo Stress Lab | Simulate Poisson loss events, lognormal severity, common annual threat shock, extreme-loss percentiles, proposed interventions |
-| Control Assurance | Inspect cross-references across the register, controls and evidence samples; detect broken references |
-| Methods & Exports | Review calculation assumptions and download risk metrics and mapping checks |
-
-## Data lineage and program logic
-
-```mermaid
-flowchart LR
-    A[Business services and threat scenarios] --> B[Risk register CSV]
-    C[Control inventory] --> D[Control and evidence mappings]
-    E[Synthetic evidence request files] --> D
-    B --> F[Python risk engine]
-    D --> F
-    F --> G[Qualitative scores and expected loss]
-    F --> H[Monte Carlo simulation]
-    G --> I[Interactive Streamlit dashboard]
-    H --> I
-    F --> J[Automated management brief]
-```
-
-## Risk model in brief
-
-- Inherent annual expected loss = `annual_frequency × mean_severity_usd`.
-- Residual frequency = `annual_frequency × (1 − preventive_effectiveness × evidence_confidence)`.
-- Residual mean severity = `mean_severity_usd × (1 − responsive_effectiveness × evidence_confidence)`.
-- Residual expected loss = `residual frequency × residual mean severity`.
-- Proposed scenario uses target efficacy and unchanged evidence confidence (no unearned assurance claims).
-- Annual simulation draws a shared annual lognormal threat factor, Poisson event counts for each risk, and lognormal loss severity per event.
-
-See [METHODOLOGY.md](docs/METHODOLOGY.md) for units, ordinal thresholds, assumptions, design tradeoffs and limitations.
-
-## Automated analysis and reproducibility
+Run the complete test suite:
 
 ```bash
 python -m pytest -q
-python -m gridbridge.report
-python -m gridbridge.report --data data/risks.csv --out outputs/my_brief.md
 ```
 
-The report command writes `outputs/executive_brief.md` and `outputs/executive_brief.json`. A sample outcome from the synthetic scenario is provided in [docs/EXECUTIVE_BRIEF.md](docs/EXECUTIVE_BRIEF.md). GitHub Actions executes the unit tests after push and pull requests.
+Validated local results:
 
-## Repository organization
+- Original risk engine: 12 tests
+- Risk governance: 26 tests
+- Control assurance: 44 tests
+- Total: 82 passing tests
 
-```text
-app.py                         Streamlit UI (six interactive workspaces)
-gridbridge/engine.py            Input validation, ratings, EAL, stress simulation
-gridbridge/report.py            Deterministic Markdown + JSON management briefs
-data/risks.csv                  15 synthetic cyber risk scenarios
-data/controls.csv               21 control inventory entries
-data/evidence.csv               21 example evidence records
-docs/CASE_STUDY.md              Risk decisions and analytical narrative
-docs/METHODOLOGY.md             Model design, uncertainty, warnings
-docs/THREAT_MODEL.md            Assets, trust boundaries, scenario reasoning
-docs/ARCHITECTURE.md            Technical architecture and dataflow
-docs/EXECUTIVE_BRIEF.md         Generated example leadership brief
-docs/evidence_samples/          21 explicitly fictional evidence-request templates
-tests/test_engine.py            Unit, property and Monte Carlo checks
-.github/workflows/ci.yml        Continuous integration
-```
+Tests cover risk calculations, governance classifications,
+exception validation, sampling integrity, control testing,
+audit finding generation and remediation requirements.
 
-## GitHub publishing
+## Business Value
 
-Create a new empty public repository named `gridbridge-cyber-risk-lab`, then from the project folder:
+GridBridge demonstrates the ability to:
 
-```bash
-git init
-git add .
-git commit -m "Build local interactive cyber risk intelligence lab"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/gridbridge-cyber-risk-lab.git
-git push -u origin main
-```
+- Translate cybersecurity exposure into business risk.
+- Communicate material risks to executive stakeholders.
+- Establish risk-informed governance decisions.
+- Evaluate security control design and operation.
+- Distinguish confirmed deficiencies from assurance gaps.
+- Develop prioritized audit findings.
+- Establish remediation accountability.
+- Produce reproducible and traceable GRC deliverables.
 
-Replace `YOUR_USERNAME` with your own account name. The remote URL does **not** exist until you create the repository. Never commit real system logs, customer data, proprietary policies, secrets, personal access tokens, or private vendor assessment results.
+## Limitations
 
-## Suggested portfolio summary
+This project is an independent educational simulation.
 
-> Developed GridBridge, a reproducible cyber risk intelligence laboratory combining Python-based risk quantification, evidence-aware control analysis, Monte Carlo tail-risk stress testing, automated executive reporting, and an interactive Streamlit dashboard. Demonstrates application of NIST-aligned risk-management concepts through a synthetic energy-analytics enterprise case study.
+All organizational information, evidence records,
+financial exposures and assessment findings are synthetic.
 
-The description intentionally distinguishes demonstrated software skills from any real-world audit certification or assurance work.
+The financial model is not empirically calibrated.
+Sample testing does not establish statistical assurance
+over the full population. Linked risk exposures may overlap.
+The application does not represent an independent audit,
+certification or regulatory compliance opinion.
 
-## Reference material
+## Author
 
-- [NIST IR 8286 Rev. 1 (2025)](https://csrc.nist.gov/pubs/ir/8286/r1/final)
-- [NIST IR 8286A Rev. 1 (2025)](https://csrc.nist.gov/pubs/ir/8286/a/r1/final)
-- [NIST SP 800-30 Rev. 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final)
-- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
-- [Streamlit local installation documentation](https://docs.streamlit.io/get-started/installation/command-line)
+**Sayee Mangesh Bandishte**
 
-## License
+Cybersecurity Governance, Risk & Compliance
 
-MIT License. Portfolio lab by Sayee Bandishte; synthetic demonstration software and data.
+Portfolio: [sayee.dev](https://sayee.dev)
 
-**Ten-project local roadmap:** [docs/PROJECT_ROADMAP.md](docs/PROJECT_ROADMAP.md)
-
-## Instant offline preview
-
-Open [`preview/offline_dashboard.html`](preview/offline_dashboard.html) with Chrome, Edge, or Firefox. The HTML bundles its own Plotly code; it needs **no installation and no network access**. It supports business service filters, independent prevention/response/evidence sensitivity sliders, quantitative charts, a heat map, ranked appetite breaches, and a risk investigation panel. It is an introductory **read-only** demo; the Streamlit app has the full editable register, Monte Carlo stress testing, CSV exports, and control-assurance views.
+GitHub: [goofy-hacker](https://github.com/goofy-hacker)
